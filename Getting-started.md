@@ -16,5 +16,6 @@ Output files are in tec360 format. In order to get the license, once you install
 ### Acknowledging Supercomputing Wales in academic papers
 
 It is vital to add a sentence on the support we receive when running in SCW. Please, add the following sentence in the Acknowledgements section of your journal/conference paper:
+
 _We acknowledge the support of the Supercomputing Wales project, which is part-funded by the European Regional Development Fund (ERDF) via Welsh Government._
 
