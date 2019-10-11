@@ -2,7 +2,7 @@ Researchers using Hydro3D and contributing to its development.
 
 
 University College London, UK:
-* Prof. Thorsten Stoesser ()
+* Prof. Thorsten Stoesser ([t.stoesser@ucl.ac.uk](mailto:t.stoesser@ucl.ac.uk))
 * Dr Razieh Halalabi ()
 * Aristos Christou ()
 * Lucy Massie ()
