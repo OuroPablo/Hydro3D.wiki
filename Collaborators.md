@@ -9,8 +9,9 @@ University College London, UK:
 * Qianyu Luo ()
 
 
-Cardiff University, UK:
-* Dr Pablo Ouro ([ourop@cardiff.ac.uk](mailto:ourop@cardiff.ac.uk)): developing actuator line models 
+**Cardiff University, UK:**
+* _Dr Pablo Ouro_ ([ourop@cardiff.ac.uk](mailto:ourop@cardiff.ac.uk)).
+Lecturer in Computational Hydraulics. Admin of Hydro3D repo. Working on applications to vertical and horizontal axis turbines, immersed boundary method, flow over roughness and code scalability.
 * Dr Zhihua Xie ()
 * Filipa Adzic ()
 * Arthur Haajali ()
