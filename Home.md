@@ -1,1 +1,8 @@
-Welcome to the Hydro3D wiki!
+Welcome to the Hydro3D wiki. This site contains some information to use and extend Hydro3D. It is arranged in the following pages:
+
+* Benchmarks: descriptions of a set of benchmarks used to validate Hydro3D.
+* Collaborators: a list of researchers that develop and use Hydro3D.
+* Configuration files: descriptions of the parameters in the configfiles required to run Hydro3D.
+* Getting started: a brief introduction to using the code.
+* Publications: a list of academic papers that have used Hydro3D.
+* Updates to the code: a description of the updates included in each version of the code.
