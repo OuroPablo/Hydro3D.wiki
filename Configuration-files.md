@@ -1,0 +1,1 @@
+This section provides a description of the configuration files used to run Hydro3D
