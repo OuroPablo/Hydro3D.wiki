@@ -10,7 +10,7 @@ University College London, UK:
 
 
 Cardiff University, UK:
-* Dr Pablo Ouro ([ourop@cardiff.ac.uk](mailto:ourop@cardiff.ac.uk)): developing actuator line models and 
+* Dr Pablo Ouro ([ourop@cardiff.ac.uk](mailto:ourop@cardiff.ac.uk)): developing actuator line models 
 * Dr Zhihua Xie ()
 * Filipa Adzic ()
 * Arthur Haajali ()
