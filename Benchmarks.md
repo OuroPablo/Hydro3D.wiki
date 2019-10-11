@@ -15,7 +15,8 @@ Aims:
 ### Solitary Wave
 
 Description: 
-Simulation of a solitary wave in a numerical wave tank. Author: Aristos Christou.
+Simulation of a solitary wave in a numerical wave tank. 
+Author: Aristos Christou.
 
 Comparison datasets: 
 
