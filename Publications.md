@@ -1,9 +1,9 @@
 This page contains a non-exhaustive list of publications in academic journals and conferences related to Hydro3D.
 
-2019
+**2019**
 * Ouro, Fraga, Lopez-Novoa, Stoesser. 2019. Scalability of an Eulerian-Lagrangian large-eddy simulation solver with hybrid MPI/OpenMP parallelisation. Computers & Fluids 179, 123-136.
 
-2018
+**2018**
 * Ouro, Stoesser, Ramirez. 2018. ASME Journal of Fluids Engineering. 
 * Ouro, Fraga, Viti, Angeloudis, Stoesser, Gualtieri. 2018. Environmental Fluid Mechanics.
 
