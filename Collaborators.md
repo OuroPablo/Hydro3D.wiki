@@ -10,14 +10,20 @@ Researchers using Hydro3D and contributing to its development.
 
 
 **Cardiff University, UK:**
-* _Dr Pablo Ouro_ ([ourop@cardiff.ac.uk](mailto:ourop@cardiff.ac.uk)).
+* _Dr Pablo Ouro_ ([ourop@cardiff.ac.uk](mailto:ourop@cardiff.ac.uk)). 
+
 Lecturer in Computational Hydraulics. Admin of Hydro3D repo. Working on applications to vertical and horizontal axis turbines, immersed boundary method, flow over roughness and code scalability.
 
 * _Dr Zhihua Xie_ ()
+
 * _Filipa Adzic_ ()
+
 * _Arthur Haajali_ ()
+
 * _Eli Mitrou_ ()
+
 * _Alex Stubbs_ ()
+
 * _Santiago Martelo_ ()
 
 
