@@ -2,6 +2,14 @@
 
 type >> make -j 16, in order to compile the code both in your workstation or Supercomputing Wales (hereafter SCW). To recompile type >> make clean, and then >> make -j 16.  To add/remove compilation flags, see “makefile” file.
 
+## Source code
+
+Some important source files:
+* fdstag.for (i.e. Finite Differences Stages) and flosol.for (Flow Solver) indicate the sequence followed by Hydro3D to allocate variables, advance the Navier-Stokes equations in time, etc.
+* imb.for computes the immersed boundary method subroutine, 
+* DeltaF_MLS.for computes shape functions
+* shapes.for generates the geometries and also computes the new coordinates when the solid moves.
+
 ## Cardiff University users
 
 ### Hydro3D in Supercomputing Wales
