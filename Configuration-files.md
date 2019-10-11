@@ -154,3 +154,22 @@ Turbine application:
 * Pitch Angle of hydrofoils = additional pitch angle to airfoils. Only to be used in VATs
 * Number of hydrofoils = number of blades for VATs only.
 * Rotational velocity (rad/s) = rotational speed of the turbine. Note this is prescribed and thus the turbine will spin always at this velocity.
+
+## LPT.cin
+
+* PSIcell (T)/PSIball (F): the user may choose between: 
+*     • PSI-cell approach (Crowe et al., 1977): the coupling is done within the cell where the particle is.
+*     • PSI-ball (Hu & Celik, 2008): the coupling is done within a local group of neighbour cells.
+* Delta function: choice of the delta function type and order of interpolation (). 
+* Results output: number of time steps between Lagrangian outputs (“tecout_#_pt.dat”).
+* Release frec: number of time steps between particle releases.
+* Number of parts/release: number of new particles per release.
+* Diameter of particles: 1) TRUE: random distribution of particles following a normal distribution whose average is given in 2); FALSE: constant diameter for all particles; 2) particle diameter in meters.
+* Diffusor width in cm.
+* LPT (F)/DF (T): Lagrangian Particle Tracking algorithm (recommended) or Direct Forcing.
+* Random release: if TRUE, only the first set of coordinates is read and the remaining bubbles are created in a random distribution around it, depending on the diffuser width; if FALSE, the initial set of coordinates for every bubble must be specified.
+* xp, yp, zp, up, vp, wp = coordinates of position and velocity for every particle if Random release=FALSE; if Random release=TRUE, only the first one is read and the rest will be created in a random field around it.
+
+## ROUGH_INFO.cin
+
+Generation of rough bed. Related implementation in roughness_function.for.
