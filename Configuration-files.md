@@ -8,6 +8,8 @@ This section provides a description of the following configuration files used to
 
 Apart from configuration files, fdstag.for (i.e. Finite Differences Stages) and flosol.for (Flow Solver) indicate the sequence followed by Hydro3D to allocate variables, advance the Navier-Stokes equations in time, etc.
 
+imb.for computes the immersed boundary method subroutine, DeltaF_MLS.for for shape functions, and shapes.for generates the geometries and also computes the new coordinates when the solid moves.
+
 ## Control.cin
 
 * keyword = type of flow. Usually “channel” flow.
@@ -88,3 +90,67 @@ Apart from configuration files, fdstag.for (i.e. Finite Differences Stages) and 
 * Number of time series points = 
 * Points = in each line indicate: block number and I,j,k indices corresponding to the location from which fluid variables will be written in a “unst_xx.dat” file. 
 
+### Boundary conditions
+
+Inflow conditions:
+* 1 –   Uniform distribution
+* 12 – 1/7th Power Law distribution both in vertical and horizontal
+* 13 – 1/7th Power Law distribution only in horizontal
+* 14 – 1/7th Power Law distribution only in vertical 
+* 15 – Logarithmic distribution in the vertical directions
+* 7   – Read inlet files from a precursor simulations stored in “inflow” folder.
+* 77 – Mapping inflow (x-plane distance “xmapp” set in timesig.for). “inflow” folder required.
+* 8   – Synthetic Eddy Method. Valid with velocity distributions 1, 12, 13, 14 and 15. In SEM.for the turbulence length scale is defined in SIGMA(1-3,:,:) and turbulence is considered homogeneous in the 3 directions, i.e. same turbulence intensity. If isotropic turbulence, set SIGMA equal in the 3 components. 
+
+Outflow:
+* 2 –  Neumann BC.
+* 21 – Convective BC
+In bounds.for you could also set a constant outlet velocity (i.e. Dirichlet condition).
+
+South, north, bottom and top:
+* 3   – Slip BC
+* 4   – No-slip BC (wall)
+* 61 – Smooth log-law
+* 62 – Rough log-law
+* 63 – 1/6th law
+* 64 – 1/7th law
+* 65 – 1/8th law
+
+5 - Periodic BC: valid in every of the 3 directions but must be set at opposite faces:
+* West and East → when running periodically infinite channel flow
+* South and North 
+* Top and Bottom
+
+## mdmap.cin
+
+Assign the sub-domains to CPUs.
+
+## infodom.cin
+
+Specify the sub-domain dimensions in the following manner: introduce by z-layers beginning with strips in x-direction.
+
+## geom.cin
+
+This file generates geometries using the immersed boundary method, which needs to be activated in control.cin “LIMB” to make it work.
+
+* Output forces = set if forces at the IB bodies should be written. If YES, the files will be named “F_Body_XX.dat” where XX corresponds to the number of the IB. This forces are computed in “caldrag” subroutine in IMB.for
+* Delta function = There are 7 delta functions in Hydro3D. These are used in the interpolation processes and adopt a different number of neighbours to do so. 2, 4 and 7 use 125 neighbours, 3 and 6 use 28 neighbours and 1 and 5 use 27. Note that the larger the number of neighbours the larger is the computational time.
+* Multi-Direct Forcing steps = extra IB loops to better enforce the no-slip condition at the solid boundaries. 
+* NIBMs = Number of immersed boundary bodies used. If more than one, copy the lines below as many time as bodies to be used.
+* Shape = 1 – square, 2- cylinder, 3- cube, 4- sphere, 11-cone, 12-dune, 13-hemisphere, 5-read geometry from file.
+* Length = Objects such as cylinders or others geometries can be extruded along the axis direction over the whole domain length or just between zini and zend. 
+* Centre = Centre of the IB geometry.
+* Radius = radius of the geometry for cylinders or spheres while characteristic side length for square or cubes.
+* Cmax = number of additional internal layers of Lagrangian markers.
+* Axis of extrusion = to be used if object if finite along the preferential direction. For instance, if reading geometry from file, this should be “-1”. 
+* File defining IB geometry = this file should have a first line with the number of markers to be read, and hereafter each line will have three columns defining x, y, and z coordinates of each marker. When generating this external geometry, this can be in local coordinates, i.e. centred in 0,0,0, and then using Cx, Cy, Cz to move it within the computational domain. 
+* Movement = set if the geometry is static or dynamic.
+* Reduction factor = usually leave it as 1.0. This should be used when IB geometries have a resolution larger than the fluid one (Reduction factor < 1.0) or lower resolution (RF > 1.0). It only adds stability to the method but it should be avoided whenever possible. 
+
+Turbine application:
+* Is this a turbine = set yes or no. If these are blades, then yes; if it is a hub, then no.
+* Axis of the turbine = specify if it is a 1-VAT, 2-HAT or 3-Actuator Line Model. All these require to read geometry from file!
+* Gravity centre of hydrofoils = move the airfoil gravity centre if needed. Only to be used for VATs.
+* Pitch Angle of hydrofoils = additional pitch angle to airfoils. Only to be used in VATs
+* Number of hydrofoils = number of blades for VATs only.
+* Rotational velocity (rad/s) = rotational speed of the turbine. Note this is prescribed and thus the turbine will spin always at this velocity.
