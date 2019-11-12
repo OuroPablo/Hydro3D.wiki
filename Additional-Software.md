@@ -26,4 +26,4 @@ _fornNewav.for:_ Average the pressure gradient dP/dx from the forcn.dat produced
 
 _subdomMerge.f90:_ Import all the tecbin*.bin file content, merge all the sub-domains information into one computational domain file. The user can also preplot the output file to have one fast loading binary computational file.
 
-_spatialAveraging.f90:_ Allow the user to average the properties in streamwise, spanwise and heightwise directions of their corresponding plans YZ,XZ,XY.
+_spatialAveraging.f90:_ Allow the user to average the flow properties in the streamwise, spanwise and heightwise directions of the corresponding plans YZ,XZ,XY.
