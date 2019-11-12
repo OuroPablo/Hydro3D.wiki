@@ -1,0 +1,17 @@
+## Additional Software
+
+Efficient modeler and researcher will be led to develop post-processing software to analyse the output file produced by Hydro3D. It can be quite overwhelming to develop software when starting with Hydro3D. The section should be considered as a hub where users are able to download software created by the community over the years to further the analysis of their Hydro3D simulations. Proficient modeler and coder are encouraged to upload their pre/post-processing software following some guidelines.
+
+## Code Annotation Guidelines:
+
+1. The software should be correctly annotated with headers for the different key sections of the code. 
+
+2. Anchor the user inputs in the code with the comment: "USER INPUT" 
+
+3. If any external sources of knowledge were used to develop the code, please references them in the header of your code to ease the understanding of the user. 
+
+4. Specify the limits of your code, eg. if it doesn’t with LSM or LRM output files. 
+
+5. Indicate the author name and the date and for which version of Hydro3D the code was developed. You can also put your address email for the user to able to contact you if he has any questions. 
+
+The software can be written in any language you desire Fortran, Python, Bashscript, C etc. Please just inform the user of the libraries he will require to install before running your code.  
