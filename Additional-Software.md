@@ -16,7 +16,15 @@ Efficient modeler and researcher will be led to develop post-processing software
  
 ## Software List:
 
+**Pre-Processing:**
 
+_fornNewav.for:_ Average the pressure gradient dP/dx from the forcn.dat produced by Hydro3D when running periodic condition at the west and east boundary. This value can be useful to calculate the shear velocity u*. 
+
+_geom_visual.for:_ Allow the user to visualise and ensure the position of his immersed boundary point within the computational domain. The software recreate the geometry and the computational domain using the geom.cin and infodom.cin file information.
+
+**Post-Processing:**
+
+_subdomMerge.for:_ Import all the tecbin*.bin file content, merge all the sub-domains information into one computational domain file. The user can also preplot the ouput file to have one fast loading binary computational file.
 
 
  
