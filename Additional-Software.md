@@ -4,16 +4,21 @@ Efficient modeler and researcher will be led to develop post-processing software
 
 ## Code Annotation Guidelines:
 
+**Program Header:**
 1. Indicate the author name and the date and for which version of Hydro3D the code was developed. You can also add your address email for the user to able to contact you if he has any questions. 
 
-2. The software should be correctly annotated with headers for the different key sections of the code. 
+2. If any external sources of knowledge were used to develop the code, please references them in the header of your code to ease the understanding of the user. 
 
-3. Anchor the user inputs in the code with the comment: "USER INPUT" 
+3. Specify the limits of your code and the Hydro3D version to which is it compatible with. 
 
-4. If any external sources of knowledge were used to develop the code, please references them in the header of your code to ease the understanding of the user. 
+**Program Body:**
 
-5. Specify the limits of your code, eg. if it doesn’t with LSM or LRM output files. 
- 
+4. The software should be correctly annotated with title headers for the different key sections of the code. 
+
+5. Anchor the user inputs in the code with the comment: "USER INPUT"
+
+6. Anchor the file inputs that the user might need to adapt to his output file with the comment: "FILE INPUT"
+
 ## Software List:
 
 **Pre-Processing:**
