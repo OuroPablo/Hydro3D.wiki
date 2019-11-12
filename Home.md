@@ -1,5 +1,6 @@
 Welcome to the Hydro3D wiki. This site contains some information to use and extend Hydro3D. It is arranged in the following pages:
 
+* [Additional Software](https://github.com/OuroPablo/Hydro3D/wiki/Benchmarks): a list of the post-processing software used and developed by the Hydro3D community.
 * [Benchmarks](https://github.com/OuroPablo/Hydro3D/wiki/Benchmarks): descriptions of a set of benchmarks used to validate Hydro3D.
 * [Collaborators](https://github.com/OuroPablo/Hydro3D/wiki/Collaborators): a list of researchers that develop and use Hydro3D.
 * [Configuration files](https://github.com/OuroPablo/Hydro3D/wiki/Configuration-files): descriptions of the parameters in the configfiles required to run Hydro3D.
