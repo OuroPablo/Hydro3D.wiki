@@ -1,4 +1,4 @@
-## Master and PhD Thesis related to Hydro3D:
+Master and PhD Thesis related to Hydro3D:
 
 **2018**
 
