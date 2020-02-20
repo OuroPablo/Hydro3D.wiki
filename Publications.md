@@ -5,6 +5,7 @@ This page contains a non-exhaustive list of publications in academic journals an
 * [Massie, L., Ouro, P., Stoesser, T., & Luo, Q. (2019). An actuator surface model to simulate vertical axis turbines. Energies, 12(24), 4741.](https://orca-mwe.cf.ac.uk/127514/1/Oura%20Barba%20P%20-%20An%20actuator%20surface%20....pdf)
 * [Vui Chua, K., Fraga, B., Stoesser, T., Ho Hong, S., & Sturm, T. (2019). Effect of bridge abutment length on turbulence structure and flow through the opening. Journal of Hydraulic Engineering, 145(6), 04019024.](https://ascelibrary.org/doi/pdf/10.1061/%28ASCE%29HY.1943-7900.0001591?casa_token=7c5vshDRloIAAAAA:F04sgMu7ZySXloMOaXR6PpDK-I3H52b-RjywBjnTID911BY7U4lW9qMxBzVJ7mTguoEQeGaVTrw)
 * [Ouro, Fraga, Lopez-Novoa, Stoesser. 2019. Scalability of an Eulerian-Lagrangian large-eddy simulation solver with hybrid MPI/OpenMP parallelisation. Computers & Fluids 179, 123-136.](https://orca-mwe.cf.ac.uk/115708/7/1-s2.0-S0045793018307424-main.pdf)
+* [Ouro, P., & Stoesser, T. (2019). Impact of environmental turbulence on the performance and loadings of a tidal stream turbine. Flow, Turbulence and Combustion, 102(3), 613-639.](https://core.ac.uk/download/pdf/161339308.pdf)
 
 **2018**
 * [Ouro, P., Stoesser, T., & Ramirez, L. (2018). Effect of Blade Cambering on Dynamic Stall in View of Designing Vertical Axis Turbines. Journal of Fluids Engineering, 140(6).](https://orca-mwe.cf.ac.uk/108041/7/fe_140_06_061104.pdf) 
